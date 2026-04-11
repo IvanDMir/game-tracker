@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="GameTracker.API/GameTracker.API.csproj" />
+  <Project Path="GameTracker.Tests/GameTracker.Tests.csproj" />
+</Solution>
